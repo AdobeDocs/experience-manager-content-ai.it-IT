@@ -17,9 +17,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: fb7ec4db1f4d90acc88b594de4c3e4ca720be2df
-workflow-type: ht
-source-wordcount: '1458'
+source-git-commit: 35b7b1df6d1a050979dd0f79429540cb054ef32e
+workflow-type: tm+mt
+source-wordcount: '1437'
 ht-degree: 100%
 ---
 
@@ -124,9 +124,6 @@ La ricerca con l’IA per la gestione dei contenuti di AEM è un componente core
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497308)
 
->[!NOTE]
->
->Le funzionalità di ricerca generativa vengono acquistate separatamente tramite una SKU per l’IA. Contatta il tuo rappresentante del reparto vendite Adobe per abilitarle per il tuo account.
 
 ### Prerequisiti {#gensearch-prerequisites}
 
